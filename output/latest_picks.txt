@@ -1,8 +1,8 @@
 Fetching Kalshi markets...
-  winner (KXNCAAFGAME): 136 open markets, 108 matched your games, 108 priced
-  spread (KXNCAAFSPREAD): 1715 open markets, 1566 matched your games, 1566 priced
-  total  (KXNCAAFTOTAL): 1145 open markets, 1027 matched your games, 1027 priced
-  2996 open markets checked, 2701 matched to your simulated games.
+  winner (KXNCAAFGAME): 106 open markets, 78 matched your games, 78 priced
+  spread (KXNCAAFSPREAD): 1336 open markets, 1153 matched your games, 1151 priced, 2 had no quotes
+  total  (KXNCAAFTOTAL): 885 open markets, 751 matched your games, 748 priced, 3 had no quotes
+  2327 open markets checked, 1982 matched to your simulated games.
 
 ==============================================================================
  THE MODEL'S PICK ON EVERY GAME
@@ -11,653 +11,473 @@ Fetching Kalshi markets...
  LEAN = model likes it, but the edge is small
  PASS = the model's side is priced too high to be worth it
 
-West Virginia @ Utah   (Fri 11/27 8:00 PM)
-  Model: Utah -23.5, total 74.1   |   Utah wins 94%, West Virginia wins 6%
-  WINNER: West Virginia to WIN the game
-          BUY NO @ 1c | model 6% | edge +5.2c   [LEAN]   (thin market or extreme price)
-          on Kalshi: "Utah wins" -> tap NO
-  SPREAD: Utah wins by 47 or fewer, or loses
-          BUY NO @ 26c | model 94% | edge +66.4c   [BET]
-          on Kalshi: "Utah wins by over 47.5 points" -> tap NO
-  TOTAL : UNDER 74.5 total points
-          BUY NO @ 25c | model 51% | edge +24.6c   [BET]
-          on Kalshi: "Full Game: Over 74.5 points scored" -> tap NO
-
-Louisville @ Kentucky   (Sat 11/28 11:00 AM)
-  Model: Louisville -5.7, total 58.6   |   Kentucky wins 35%, Louisville wins 65%
-  WINNER: Louisville to WIN the game
-          BUY NO @ 58c | model 65% | edge +5.1c   [BET]
-          on Kalshi: "Kentucky wins" -> tap NO
-  SPREAD: Louisville wins by MORE than 4.5
-          BUY YES @ 42c | model 53% | edge +9.5c   [BET]
-          on Kalshi: "Louisville wins by over 4.5 points" -> tap YES
-  TOTAL : OVER 55.5 total points
-          BUY YES @ 43c | model 57% | edge +12.5c   [BET]
-          on Kalshi: "Full Game: Over 55.5 points scored" -> tap YES
-
-Boston College @ Miami   (Sat 11/28 11:00 AM)
-  Model: Miami -29.4, total 56.0   |   Miami wins 97%, Boston College wins 3%
-  WINNER: Miami to WIN the game
-          BUY YES @ 96c | model 97% | edge +0.9c   [LEAN]   (thin market or extreme price)
-          on Kalshi: "Miami (FL) wins" -> tap YES
-  SPREAD: Miami wins by MORE than 21.5
-          BUY YES @ 57c | model 69% | edge +10.1c   [BET]
-          on Kalshi: "Miami (FL) wins by over 21.5 points" -> tap YES
-  TOTAL : OVER 55.5 total points
-          BUY YES @ 47c | model 52% | edge +3.1c   [LEAN]
-          on Kalshi: "Full Game: Over 55.5 points scored" -> tap YES
-
-NC State @ North Carolina   (Sat 11/28 11:00 AM)
-  Model: North Carolina -7.2, total 51.5   |   North Carolina wins 69%, NC State wins 31%
-  WINNER: North Carolina to WIN the game
-          BUY YES @ 67c | model 69% | edge +0.1c   [LEAN]
-          on Kalshi: "North Carolina wins" -> tap YES
-  SPREAD: North Carolina wins by MORE than 4.5
-          BUY YES @ 53c | model 58% | edge +3.1c   [LEAN]
-          on Kalshi: "North Carolina wins by over 4.5 points" -> tap YES
-  TOTAL : UNDER 52.5 total points
-          BUY NO @ 48c | model 52% | edge +2.4c   [LEAN]
-          on Kalshi: "Full Game: Over 52.5 points scored" -> tap NO
-
-Central Michigan @ Ball State   (Sat 11/28 11:00 AM)
-  Model: Central Michigan -5.4, total 49.4   |   Ball State wins 36%, Central Michigan wins 64%
-  WINNER: Central Michigan to WIN the game
-          BUY YES @ 62c | model 64% | edge -0.0c   [PASS]
-          on Kalshi: "Central Michigan wins" -> tap YES
-  SPREAD: Central Michigan wins by MORE than 4.5
-          BUY YES @ 47c | model 53% | edge +4.1c   [LEAN]
-          on Kalshi: "Central Michigan wins by over 4.5 points" -> tap YES
-  TOTAL : UNDER 50.5 total points
-          BUY NO @ 51c | model 52% | edge -0.4c   [PASS]
-          on Kalshi: "Full Game: Over 50.5 points scored" -> tap NO
-
-Navy @ Charlotte   (Sat 11/28 11:00 AM)
-  Model: Navy -15.2, total 55.4   |   Charlotte wins 16%, Navy wins 84%
-  WINNER: Navy to WIN the game
-          BUY YES @ 87c | model 84% | edge -3.6c   [PASS]
-          on Kalshi: "Navy wins" -> tap YES
-  SPREAD: Navy wins by 16 or fewer, or loses
-          BUY NO @ 50c | model 53% | edge +1.1c   [LEAN]
-          on Kalshi: "Navy wins by over 16.5 points" -> tap NO
-  TOTAL : OVER 55.5 total points
-          BUY YES @ 44c | model 50% | edge +4.7c   [LEAN]
-          on Kalshi: "Full Game: Over 55.5 points scored" -> tap YES
-
-Louisiana Tech @ Georgia Southern   (Sat 11/28 11:00 AM)
-  Model: Louisiana Tech -0.7, total 54.0   |   Georgia Southern wins 49%, Louisiana Tech wins 51%
-  WINNER: Louisiana Tech to WIN the game
-          BUY NO @ 47c | model 51% | edge +2.6c   [LEAN]
-          on Kalshi: "Georgia Southern wins" -> tap NO
-  SPREAD: Georgia Southern wins by 1 or fewer, or loses
-          BUY NO @ 50c | model 54% | edge +2.3c   [LEAN]
-          on Kalshi: "Georgia Southern wins by over 1.5 points" -> tap NO
-  TOTAL : OVER 53.5 total points
-          BUY YES @ 49c | model 51% | edge +0.3c   [LEAN]
-          on Kalshi: "Full Game: Over 53.5 points scored" -> tap YES
-
-Notre Dame @ Syracuse   (Sat 11/28 11:00 AM)
-  Model: Notre Dame -23.9, total 56.9   |   Syracuse wins 6%, Notre Dame wins 94%
-  WINNER: Notre Dame to WIN the game
-          BUY YES @ 96c | model 94% | edge -2.6c   [PASS]   (thin market or extreme price)
-          on Kalshi: "Notre Dame wins" -> tap YES
-  SPREAD: Notre Dame wins by 30 or fewer, or loses
-          BUY NO @ 62c | model 67% | edge +3.4c   [LEAN]
-          on Kalshi: "Notre Dame wins by over 30.5 points" -> tap NO
-  TOTAL : OVER 55.5 total points
-          BUY YES @ 44c | model 54% | edge +8.4c   [BET]
-          on Kalshi: "Full Game: Over 55.5 points scored" -> tap YES
-
-Michigan @ Ohio State   (Sat 11/28 11:00 AM)
-  Model: Ohio State -17.7, total 41.7   |   Ohio State wins 88%, Michigan wins 12%
-  WINNER: Ohio State to WIN the game
-          BUY NO @ 78c | model 88% | edge +8.5c   [BET]
-          on Kalshi: "Michigan wins" -> tap NO
-  SPREAD: Ohio State wins by MORE than 14.5
-          BUY YES @ 38c | model 57% | edge +17.6c   [BET]
-          on Kalshi: "Ohio St. wins by over 14.5 points" -> tap YES
-  TOTAL : OVER 41.5 total points
-          BUY YES @ 36c | model 52% | edge +14.1c   [BET]
-          on Kalshi: "Full Game: Over 41.5 points scored" -> tap YES
-
-UConn @ Wyoming   (Sat 11/28 11:00 AM)
-  Model: UConn -4.7, total 44.7   |   Wyoming wins 38%, UConn wins 62%
-  WINNER: UConn to WIN the game
-          BUY YES @ 61c | model 62% | edge -0.3c   [PASS]
-          on Kalshi: "UConn wins" -> tap YES
-  SPREAD: UConn wins by MORE than 4.5
-          BUY YES @ 47c | model 51% | edge +2.7c   [LEAN]
-          on Kalshi: "UConn wins by over 4.5 points" -> tap YES
-  TOTAL : UNDER 47.5 total points
-          BUY NO @ 55c | model 56% | edge -0.5c   [PASS]
-          on Kalshi: "Full Game: Over 47.5 points scored" -> tap NO
-
-Illinois @ Northwestern   (Sat 11/28 11:30 AM)
-  Model: Northwestern -6.5, total 46.1   |   Northwestern wins 67%, Illinois wins 33%
-  WINNER: Northwestern to WIN the game
-          BUY YES @ 60c | model 67% | edge +5.2c   [BET]
-          on Kalshi: "Northwestern wins" -> tap YES
-  SPREAD: Northwestern wins by MORE than 6.5
-          BUY YES @ 40c | model 50% | edge +8.6c   [BET]
-          on Kalshi: "Northwestern wins by over 6.5 points" -> tap YES
-  TOTAL : UNDER 48.5 total points
-          BUY NO @ 49c | model 55% | edge +4.7c   [LEAN]
-          on Kalshi: "Full Game: Over 48.5 points scored" -> tap NO
-
-LSU @ Arkansas   (Sat 11/28 11:45 AM)
-  Model: LSU -12.5, total 51.1   |   Arkansas wins 20%, LSU wins 80%
-  WINNER: LSU to WIN the game
-          BUY NO @ 85c | model 80% | edge -6.3c   [PASS]
-          on Kalshi: "Arkansas wins" -> tap NO
-  SPREAD: LSU wins by 13 or fewer, or loses
-          BUY NO @ 46c | model 52% | edge +4.3c   [LEAN]
-          on Kalshi: "LSU wins by over 13.5 points" -> tap NO
-  TOTAL : OVER 50.5 total points
-          BUY YES @ 49c | model 52% | edge +0.8c   [LEAN]
-          on Kalshi: "Full Game: Over 50.5 points scored" -> tap YES
-
-Southern Miss @ Old Dominion   (Sat 11/28 12:00 PM)
-  Model: Old Dominion -7.6, total 51.9   |   Old Dominion wins 69%, Southern Miss wins 31%
-  WINNER: Old Dominion to WIN the game
-          BUY NO @ 66c | model 69% | edge +1.3c   [LEAN]
-          on Kalshi: "Southern Miss wins" -> tap NO
-  SPREAD: Old Dominion wins by MORE than 5.5
-          BUY YES @ 50c | model 55% | edge +3.6c   [LEAN]
-          on Kalshi: "Old Dominion wins by over 5.5 points" -> tap YES
-  TOTAL : OVER 51.5 total points
-          BUY YES @ 43c | model 51% | edge +6.0c   [BET]
-          on Kalshi: "Full Game: Over 51.5 points scored" -> tap YES
-
-Florida Atlantic @ East Carolina   (Sat 11/28 12:00 PM)
-  Model: East Carolina -2.0, total 65.2   |   East Carolina wins 56%, Florida Atlantic wins 44%
-  WINNER: East Carolina to WIN the game
-          BUY NO @ 53c | model 56% | edge +1.6c   [LEAN]
-          on Kalshi: "Florida Atlantic wins" -> tap NO
-  SPREAD: Florida Atlantic wins by 1 or fewer, or loses
-          BUY NO @ 55c | model 59% | edge +2.2c   [LEAN]
-          on Kalshi: "Florida Atlantic wins by over 1.5 points" -> tap NO
-  TOTAL : OVER 59.5 total points
-          BUY YES @ 46c | model 63% | edge +15.7c   [BET]
-          on Kalshi: "Full Game: Over 59.5 points scored" -> tap YES
-
-Marshall @ UL Monroe   (Sat 11/28 12:00 PM)
-  Model: Marshall -5.3, total 50.4   |   UL Monroe wins 36%, Marshall wins 64%
-  WINNER: Marshall to WIN the game
-          BUY YES @ 69c | model 64% | edge -6.9c   [PASS]
-          on Kalshi: "Marshall wins" -> tap YES
-  SPREAD: Marshall wins by 5 or fewer, or loses
-          BUY NO @ 47c | model 50% | edge +1.3c   [LEAN]
-          on Kalshi: "Marshall wins by over 5.5 points" -> tap NO
-  TOTAL : UNDER 51.5 total points
-          BUY NO @ 52c | model 52% | edge -1.7c   [PASS]
-          on Kalshi: "Full Game: Over 51.5 points scored" -> tap NO
-
 Kennesaw State @ Western Kentucky   (Sat 11/28 12:00 PM)
-  Model: Kennesaw State -1.7, total 57.4   |   Western Kentucky wins 46%, Kennesaw State wins 54%
+  Model: Kennesaw State -1.5, total 57.5   |   Western Kentucky wins 47%, Kennesaw State wins 53%
   WINNER: Kennesaw State to WIN the game
-          BUY NO @ 60c | model 54% | edge -7.2c   [PASS]
-          on Kalshi: "Western Kentucky wins" -> tap NO
-  SPREAD: Kennesaw State wins by 2 or fewer, or loses
-          BUY NO @ 45c | model 51% | edge +4.6c   [LEAN]
-          on Kalshi: "Kennesaw St. wins by over 2.5 points" -> tap NO
-  TOTAL : OVER 55.5 total points
-          BUY YES @ 45c | model 54% | edge +7.4c   [BET]
-          on Kalshi: "Full Game: Over 55.5 points scored" -> tap YES
-
-Kansas State @ Iowa State   (Sat 11/28 1:00 PM)
-  Model: Iowa State -6.3, total 59.3   |   Iowa State wins 66%, Kansas State wins 34%
-  WINNER: Iowa State to WIN the game
-          BUY NO @ 64c | model 66% | edge +0.4c   [LEAN]
-          on Kalshi: "Kansas St. wins" -> tap NO
-  SPREAD: Iowa State wins by MORE than 4.5
-          BUY YES @ 51c | model 55% | edge +2.5c   [LEAN]
-          on Kalshi: "Iowa St. wins by over 4.5 points" -> tap YES
-  TOTAL : OVER 55.5 total points
-          BUY YES @ 41c | model 60% | edge +16.9c   [BET]
-          on Kalshi: "Full Game: Over 55.5 points scored" -> tap YES
-
-New Mexico State @ Middle Tennessee   (Sat 11/28 1:00 PM)
-  Model: Middle Tennessee -6.1, total 54.0   |   Middle Tennessee wins 65%, New Mexico State wins 35%
-  WINNER: Middle Tennessee to WIN the game
-          BUY NO @ 61c | model 65% | edge +2.7c   [LEAN]
-          on Kalshi: "New Mexico St. wins" -> tap NO
-  SPREAD: Middle Tennessee wins by MORE than 4.5
-          BUY YES @ 46c | model 55% | edge +6.9c   [BET]
-          on Kalshi: "Middle Tennessee wins by over 4.5 points" -> tap YES
-  TOTAL : OVER 53.5 total points
-          BUY YES @ 44c | model 52% | edge +6.6c   [BET]
-          on Kalshi: "Full Game: Over 53.5 points scored" -> tap YES
-
-Coastal Carolina @ James Madison   (Sat 11/28 1:00 PM)
-  Model: James Madison -19.4, total 58.5   |   James Madison wins 90%, Coastal Carolina wins 10%
-  WINNER: James Madison to WIN the game
-          BUY YES @ 89c | model 90% | edge -0.0c   [PASS]
-          on Kalshi: "James Madison wins" -> tap YES
-  SPREAD: James Madison wins by MORE than 7.5
-          BUY YES @ 72c | model 78% | edge +4.1c   [LEAN]
-          on Kalshi: "James Madison wins by over 7.5 points" -> tap YES
-  TOTAL : OVER 58.5 total points
-          BUY YES @ 40c | model 50% | edge +8.7c   [BET]
-          on Kalshi: "Full Game: Over 58.5 points scored" -> tap YES
+          BUY YES @ 80c | model 53% | edge -27.7c   [PASS]
+          on Kalshi: "Kennesaw St. wins" -> tap YES
+  SPREAD: Kennesaw State wins by 3 or fewer, or loses
+          BUY NO @ 44c | model 54% | edge +8.7c   [LEAN]   (thin market or extreme price)
+          on Kalshi: "Kennesaw St. wins by over 3.5 points" -> tap NO
+  TOTAL : UNDER 64.5 total points
+          BUY NO @ 76c | model 67% | edge -10.2c   [PASS]
+          on Kalshi: "Full Game: Over 64.5 points scored" -> tap NO
 
 Sam Houston @ Florida International   (Sat 11/28 1:00 PM)
-  Model: Florida International -13.1, total 34.5   |   Florida International wins 80%, Sam Houston wins 20%
+  Model: Florida International -13.5, total 34.8   |   Florida International wins 82%, Sam Houston wins 18%
   WINNER: Florida International to WIN the game
-          BUY NO @ 81c | model 80% | edge -1.8c   [PASS]
+          BUY NO @ 97c | model 82% | edge -15.5c   [PASS]   (thin market or extreme price)
           on Kalshi: "Sam Houston wins" -> tap NO
   SPREAD: Florida International wins by MORE than 11.5
-          BUY YES @ 50c | model 52% | edge +0.7c   [LEAN]
+          BUY YES @ 46c | model 54% | edge +6.5c   [BET]
           on Kalshi: "Florida International wins by over 11.5 points" -> tap YES
-  TOTAL : UNDER 35.5 total points
-          BUY NO @ 34c | model 51% | edge +15.7c   [BET]
-          on Kalshi: "Full Game: Over 35.5 points scored" -> tap NO
+  TOTAL : UNDER 38.5 total points
+          BUY NO @ 45c | model 57% | edge +10.6c   [BET]
+          on Kalshi: "Full Game: Over 38.5 points scored" -> tap NO
 
-Louisiana @ Georgia State   (Sat 11/28 1:00 PM)
-  Model: Louisiana -2.5, total 60.1   |   Georgia State wins 43%, Louisiana wins 57%
-  WINNER: Louisiana to WIN the game
-          BUY YES @ 64c | model 57% | edge -8.6c   [PASS]
-          on Kalshi: "Louisiana wins" -> tap YES
-  SPREAD: Louisiana wins by 6 or fewer, or loses
-          BUY NO @ 55c | model 60% | edge +3.0c   [LEAN]
-          on Kalshi: "Louisiana wins by over 6.5 points" -> tap NO
+Kansas State @ Iowa State   (Sat 11/28 1:00 PM)
+  Model: Iowa State -6.1, total 59.1   |   Iowa State wins 66%, Kansas State wins 34%
+  WINNER: Kansas State to WIN the game
+          BUY NO @ 1c | model 34% | edge +32.7c   [LEAN]   (thin market or extreme price)
+          on Kalshi: "Iowa St. wins" -> tap NO
+  SPREAD: Iowa State wins by 13 or fewer, or loses
+          BUY NO @ 28c | model 68% | edge +38.5c   [BET]
+          on Kalshi: "Iowa St. wins by over 13.5 points" -> tap NO
   TOTAL : OVER 57.5 total points
-          BUY YES @ 44c | model 57% | edge +10.8c   [BET]
+          BUY YES @ 32c | model 54% | edge +20.1c   [BET]
           on Kalshi: "Full Game: Over 57.5 points scored" -> tap YES
 
-UCF @ Colorado   (Sat 11/28 1:00 PM)
-  Model: UCF -3.0, total 45.5   |   Colorado wins 42%, UCF wins 58%
-  WINNER: UCF to WIN the game
-          BUY YES @ 48c | model 58% | edge +8.2c   [BET]
-          on Kalshi: "UCF wins" -> tap YES
-  SPREAD: Colorado wins by 2 or fewer, or loses
-          BUY NO @ 51c | model 63% | edge +10.3c   [BET]
-          on Kalshi: "Colorado wins by over 2.5 points" -> tap NO
-  TOTAL : UNDER 50.5 total points
-          BUY NO @ 57c | model 61% | edge +2.2c   [LEAN]
-          on Kalshi: "Full Game: Over 50.5 points scored" -> tap NO
-
-Liberty @ Missouri State   (Sat 11/28 1:00 PM)
-  Model: Liberty -13.6, total 48.1   |   Missouri State wins 19%, Liberty wins 81%
-  WINNER: Liberty to WIN the game
-          BUY YES @ 89c | model 81% | edge -8.9c   [PASS]
-          on Kalshi: "Liberty wins" -> tap YES
-  SPREAD: Liberty wins by 16 or fewer, or loses
-          BUY NO @ 44c | model 58% | edge +12.3c   [BET]
-          on Kalshi: "Liberty wins by over 16.5 points" -> tap NO
-  TOTAL : UNDER 49.5 total points
-          BUY NO @ 41c | model 53% | edge +10.0c   [BET]
-          on Kalshi: "Full Game: Over 49.5 points scored" -> tap NO
+Louisiana @ Georgia State   (Sat 11/28 1:00 PM)
+  Model: Louisiana -2.0, total 60.0   |   Georgia State wins 45%, Louisiana wins 55%
+  WINNER: Louisiana to WIN the game
+          BUY YES @ 87c | model 55% | edge -32.7c   [PASS]
+          on Kalshi: "Louisiana wins" -> tap YES
+  SPREAD: Louisiana wins by 4 or fewer, or loses
+          BUY NO @ 34c | model 56% | edge +20.2c   [BET]
+          on Kalshi: "Louisiana wins by over 4.5 points" -> tap NO
+  TOTAL : UNDER 63.5 total points
+          BUY NO @ 28c | model 58% | edge +28.8c   [BET]
+          on Kalshi: "Full Game: Over 63.5 points scored" -> tap NO
 
 Army @ Rice   (Sat 11/28 1:00 PM)
-  Model: Army -8.0, total 48.7   |   Rice wins 31%, Army wins 69%
+  Model: Army -7.0, total 46.6   |   Rice wins 33%, Army wins 67%
   WINNER: Army to WIN the game
-          BUY NO @ 65c | model 69% | edge +2.8c   [LEAN]
+          BUY NO @ 98c | model 67% | edge -31.0c   [PASS]   (thin market or extreme price)
           on Kalshi: "Rice wins" -> tap NO
-  SPREAD: Army wins by MORE than 7.5
-          BUY YES @ 40c | model 51% | edge +9.3c   [BET]
-          on Kalshi: "Army wins by over 7.5 points" -> tap YES
-  TOTAL : OVER 48.5 total points
-          BUY YES @ 43c | model 51% | edge +5.8c   [BET]
-          on Kalshi: "Full Game: Over 48.5 points scored" -> tap YES
+  SPREAD: Army wins by 10 or fewer, or loses
+          BUY NO @ 27c | model 60% | edge +31.3c   [BET]
+          on Kalshi: "Army wins by over 10.5 points" -> tap NO
+  TOTAL : UNDER 50.5 total points
+          BUY NO @ 35c | model 59% | edge +22.1c   [BET]
+          on Kalshi: "Full Game: Over 50.5 points scored" -> tap NO
 
-South Carolina @ Clemson   (Sat 11/28 2:00 PM)
-  Model: Clemson -1.3, total 42.7   |   Clemson wins 53%, South Carolina wins 47%
-  WINNER: Clemson to WIN the game
-          BUY YES @ 32c | model 53% | edge +19.1c   [BET]
-          on Kalshi: "Clemson wins" -> tap YES
-  SPREAD: South Carolina wins by 2 or fewer, or loses
-          BUY NO @ 36c | model 58% | edge +20.5c   [BET]
-          on Kalshi: "South Carolina wins by over 2.5 points" -> tap NO
-  TOTAL : OVER 42.5 total points
-          BUY YES @ 51c | model 51% | edge -2.2c   [PASS]
-          on Kalshi: "Full Game: Over 42.5 points scored" -> tap YES
+New Mexico State @ Middle Tennessee   (Sat 11/28 1:00 PM)
+  Model: Middle Tennessee -6.1, total 54.4   |   Middle Tennessee wins 65%, New Mexico State wins 35%
+  WINNER: New Mexico State to WIN the game
+          BUY NO @ 1c | model 35% | edge +33.9c   [LEAN]   (thin market or extreme price)
+          on Kalshi: "Middle Tennessee wins" -> tap NO
+  SPREAD: Middle Tennessee wins by 20 or fewer, or loses
+          BUY NO @ 33c | model 82% | edge +47.4c   [BET]
+          on Kalshi: "Middle Tennessee wins by over 20.5 points" -> tap NO
+  TOTAL : UNDER 62.5 total points
+          BUY NO @ 1c | model 68% | edge +67.2c   [LEAN]   (thin market or extreme price)
+          on Kalshi: "Full Game: Over 62.5 points scored" -> tap NO
 
-Virginia @ Virginia Tech   (Sat 11/28 2:00 PM)
-  Model: Virginia -1.8, total 52.3   |   Virginia Tech wins 45%, Virginia wins 55%
-  WINNER: Virginia to WIN the game
-          BUY YES @ 44c | model 55% | edge +9.2c   [BET]
-          on Kalshi: "Virginia wins" -> tap YES
-  SPREAD: Virginia wins by MORE than 1.5
-          BUY YES @ 41c | model 52% | edge +9.6c   [BET]
-          on Kalshi: "Virginia wins by over 1.5 points" -> tap YES
-  TOTAL : OVER 51.5 total points
-          BUY YES @ 48c | model 52% | edge +2.1c   [LEAN]
-          on Kalshi: "Full Game: Over 51.5 points scored" -> tap YES
+Coastal Carolina @ James Madison   (Sat 11/28 1:00 PM)
+  Model: James Madison -19.6, total 58.7   |   James Madison wins 90%, Coastal Carolina wins 10%
+  WINNER: Coastal Carolina to WIN the game
+          BUY YES @ 1c | model 10% | edge +8.9c   [LEAN]   (thin market or extreme price)
+          on Kalshi: "Coastal Carolina wins" -> tap YES
+  SPREAD: James Madison wins by 44 or fewer, or loses
+          BUY NO @ 45c | model 95% | edge +48.0c   [BET]
+          on Kalshi: "James Madison wins by over 44.5 points" -> tap NO
+  TOTAL : UNDER 59.5 total points
+          BUY NO @ 1c | model 52% | edge +50.8c   [LEAN]   (thin market or extreme price)
+          on Kalshi: "Full Game: Over 59.5 points scored" -> tap NO
+
+UCF @ Colorado   (Sat 11/28 1:00 PM)
+  Model: UCF -2.9, total 48.0   |   Colorado wins 43%, UCF wins 57%
+  WINNER: UCF to WIN the game
+          BUY YES @ 1c | model 57% | edge +56.3c   [LEAN]   (thin market or extreme price)
+          on Kalshi: "UCF wins" -> tap YES
+  SPREAD: Colorado wins by 31 or fewer, or loses
+          BUY NO @ 35c | model 99% | edge +62.1c   [BET]
+          on Kalshi: "Colorado wins by over 31.5 points" -> tap NO
+  TOTAL : UNDER 54.5 total points
+          BUY NO @ 37c | model 65% | edge +26.4c   [BET]
+          on Kalshi: "Full Game: Over 54.5 points scored" -> tap NO
+
+Liberty @ Missouri State   (Sat 11/28 1:00 PM)
+  Model: Liberty -13.8, total 48.5   |   Missouri State wins 18%, Liberty wins 82%
+  WINNER: Missouri State to WIN the game
+          BUY YES @ 1c | model 18% | edge +17.4c   [LEAN]   (thin market or extreme price)
+          on Kalshi: "Missouri St. wins" -> tap YES
+  SPREAD: Liberty wins by 35 or fewer, or loses
+          BUY NO @ 80c | model 92% | edge +11.3c   [BET]
+          on Kalshi: "Liberty wins by over 35.5 points" -> tap NO
+  TOTAL : UNDER 73.5 total points
+          BUY NO @ 34c | model 94% | edge +57.9c   [BET]
+          on Kalshi: "Full Game: Over 73.5 points scored" -> tap NO
 
 Troy @ Arkansas State   (Sat 11/28 2:00 PM)
-  Model: Arkansas State -5.3, total 44.5   |   Arkansas State wins 64%, Troy wins 36%
+  Model: Arkansas State -5.2, total 44.7   |   Arkansas State wins 63%, Troy wins 37%
   WINNER: Arkansas State to WIN the game
-          BUY YES @ 61c | model 64% | edge +0.9c   [LEAN]
-          on Kalshi: "Arkansas St. wins" -> tap YES
+          BUY NO @ 56c | model 63% | edge +5.6c   [BET]
+          on Kalshi: "Troy wins" -> tap NO
   SPREAD: Arkansas State wins by MORE than 4.5
-          BUY YES @ 47c | model 52% | edge +3.7c   [LEAN]
+          BUY YES @ 38c | model 53% | edge +13.0c   [BET]
           on Kalshi: "Arkansas St. wins by over 4.5 points" -> tap YES
-  TOTAL : UNDER 47.5 total points
-          BUY NO @ 51c | model 57% | edge +4.0c   [LEAN]
-          on Kalshi: "Full Game: Over 47.5 points scored" -> tap NO
+  TOTAL : OVER 38.5 total points
+          BUY YES @ 29c | model 65% | edge +34.2c   [BET]
+          on Kalshi: "Full Game: Over 38.5 points scored" -> tap YES
 
-Massachusetts @ Bowling Green   (Sat 11/28 2:30 PM)
-  Model: Bowling Green -2.7, total 39.5   |   Bowling Green wins 58%, Massachusetts wins 42%
-  WINNER: Bowling Green to WIN the game
-          BUY YES @ 58c | model 57% | edge -2.2c   [PASS]
-          on Kalshi: "Bowling Green wins" -> tap YES
-  SPREAD: Bowling Green wins by 6 or fewer, or loses
-          BUY NO @ 60c | model 60% | edge -2.2c   [PASS]
-          on Kalshi: "Bowling Green wins by over 6.5 points" -> tap NO
-  TOTAL : UNDER 42.5 total points
-          BUY NO @ 54c | model 56% | edge +0.4c   [LEAN]
-          on Kalshi: "Full Game: Over 42.5 points scored" -> tap NO
+South Carolina @ Clemson   (Sat 11/28 2:00 PM)
+  Model: Clemson -1.3, total 43.0   |   Clemson wins 54%, South Carolina wins 46%
+  WINNER: Clemson to WIN the game
+          BUY NO @ 26c | model 54% | edge +26.3c   [BET]
+          on Kalshi: "South Carolina wins" -> tap NO
+  SPREAD: South Carolina wins by 1 or fewer, or loses
+          BUY NO @ 27c | model 56% | edge +27.8c   [BET]
+          on Kalshi: "South Carolina wins by over 1.5 points" -> tap NO
+  TOTAL : OVER 41.5 total points
+          BUY YES @ 35c | model 54% | edge +17.3c   [BET]
+          on Kalshi: "Full Game: Over 41.5 points scored" -> tap YES
 
-SMU @ Stanford   (Sat 11/28 2:30 PM)
-  Model: SMU -7.4, total 58.6   |   Stanford wins 31%, SMU wins 69%
-  WINNER: SMU to WIN the game
-          BUY NO @ 72c | model 69% | edge -4.8c   [PASS]
-          on Kalshi: "Stanford wins" -> tap NO
-  SPREAD: SMU wins by 20 or fewer, or loses
-          BUY NO @ 78c | model 80% | edge +0.9c   [LEAN]
-          on Kalshi: "SMU wins by over 20.5 points" -> tap NO
-  TOTAL : UNDER 60.5 total points
-          BUY NO @ 49c | model 55% | edge +4.0c   [LEAN]
-          on Kalshi: "Full Game: Over 60.5 points scored" -> tap NO
-
-Tulane @ South Florida   (Sat 11/28 2:30 PM)
-  Model: South Florida -8.7, total 40.9   |   South Florida wins 71%, Tulane wins 29%
-  WINNER: South Florida to WIN the game
-          BUY YES @ 69c | model 71% | edge +0.9c   [LEAN]
-          on Kalshi: "South Florida wins" -> tap YES
-  SPREAD: South Florida wins by MORE than 7.5
-          BUY YES @ 45c | model 53% | edge +5.9c   [BET]
-          on Kalshi: "South Florida wins by over 7.5 points" -> tap YES
-  TOTAL : UNDER 44.5 total points
-          BUY NO @ 49c | model 58% | edge +7.3c   [BET]
-          on Kalshi: "Full Game: Over 44.5 points scored" -> tap NO
-
-Georgia Tech @ Georgia   (Sat 11/28 2:30 PM)
-  Model: Georgia -32.9, total 56.3   |   Georgia wins 98%, Georgia Tech wins 2%
-  WINNER: Georgia to WIN the game
-          BUY YES @ 99c | model 98% | edge -0.9c   [PASS]   (thin market or extreme price)
-          on Kalshi: "Georgia wins" -> tap YES
-  SPREAD: Georgia wins by 35 or fewer, or loses
-          BUY NO @ 48c | model 59% | edge +8.9c   [BET]
-          on Kalshi: "Georgia wins by over 35.5 points" -> tap NO
-  TOTAL : OVER 56.5 total points
-          BUY YES @ 48c | model 50% | edge +0.7c   [LEAN]
-          on Kalshi: "Full Game: Over 56.5 points scored" -> tap YES
-
-Duke @ Wake Forest   (Sat 11/28 2:30 PM)
-  Model: Wake Forest -11.1, total 53.6   |   Wake Forest wins 77%, Duke wins 23%
-  WINNER: Wake Forest to WIN the game
-          BUY YES @ 85c | model 77% | edge -9.0c   [PASS]
-          on Kalshi: "Wake Forest wins" -> tap YES
-  SPREAD: Wake Forest wins by 13 or fewer, or loses
-          BUY NO @ 45c | model 56% | edge +9.5c   [BET]
-          on Kalshi: "Wake Forest wins by over 13.5 points" -> tap NO
-  TOTAL : UNDER 54.5 total points
-          BUY NO @ 49c | model 52% | edge +1.4c   [LEAN]
-          on Kalshi: "Full Game: Over 54.5 points scored" -> tap NO
-
-Cincinnati @ BYU   (Sat 11/28 2:30 PM)
-  Model: BYU -15.8, total 54.0   |   BYU wins 85%, Cincinnati wins 15%
-  WINNER: BYU to WIN the game
-          BUY NO @ 87c | model 85% | edge -2.8c   [PASS]
-          on Kalshi: "Cincinnati wins" -> tap NO
-  SPREAD: BYU wins by 20 or fewer, or loses
-          BUY NO @ 60c | model 62% | edge -0.0c   [PASS]
-          on Kalshi: "BYU wins by over 20.5 points" -> tap NO
-  TOTAL : UNDER 54.5 total points
-          BUY NO @ 47c | model 51% | edge +1.9c   [LEAN]
-          on Kalshi: "Full Game: Over 54.5 points scored" -> tap NO
+Virginia @ Virginia Tech   (Sat 11/28 2:00 PM)
+  Model: Virginia -1.8, total 52.6   |   Virginia Tech wins 45%, Virginia wins 55%
+  WINNER: Virginia to WIN the game
+          BUY YES @ 64c | model 55% | edge -10.9c   [PASS]
+          on Kalshi: "Virginia wins" -> tap YES
+  SPREAD: Virginia wins by 2 or fewer, or loses
+          BUY NO @ 46c | model 51% | edge +2.9c   [LEAN]
+          on Kalshi: "Virginia wins by over 2.5 points" -> tap NO
+  TOTAL : OVER 42.5 total points
+          BUY YES @ 30c | model 73% | edge +41.6c   [BET]
+          on Kalshi: "Full Game: Over 42.5 points scored" -> tap YES
 
 USC @ UCLA   (Sat 11/28 2:30 PM)
-  Model: UCLA -4.0, total 53.2   |   UCLA wins 60%, USC wins 40%
+  Model: UCLA -4.1, total 53.2   |   UCLA wins 60%, USC wins 40%
   WINNER: UCLA to WIN the game
-          BUY NO @ 37c | model 60% | edge +21.5c   [BET]
-          on Kalshi: "USC wins" -> tap NO
-  SPREAD: USC wins by 2 or fewer, or loses
-          BUY NO @ 40c | model 65% | edge +23.5c   [BET]
-          on Kalshi: "USC wins by over 2.5 points" -> tap NO
-  TOTAL : OVER 48.5 total points
-          BUY YES @ 44c | model 62% | edge +16.1c   [BET]
-          on Kalshi: "Full Game: Over 48.5 points scored" -> tap YES
+          BUY YES @ 4c | model 60% | edge +55.8c   [LEAN]   (thin market or extreme price)
+          on Kalshi: "UCLA wins" -> tap YES
+  SPREAD: USC wins by 17 or fewer, or loses
+          BUY NO @ 25c | model 92% | edge +65.5c   [BET]
+          on Kalshi: "USC wins by over 17.5 points" -> tap NO
+  TOTAL : UNDER 54.5 total points
+          BUY NO @ 31c | model 53% | edge +20.4c   [BET]
+          on Kalshi: "Full Game: Over 54.5 points scored" -> tap NO
 
-Penn State @ Maryland   (Sat 11/28 2:30 PM)
-  Model: Penn State -8.5, total 52.6   |   Maryland wins 29%, Penn State wins 71%
-  WINNER: Penn State to WIN the game
-          BUY YES @ 72c | model 71% | edge -2.6c   [PASS]
-          on Kalshi: "Penn St. wins" -> tap YES
-  SPREAD: Penn State wins by MORE than 7.5
-          BUY YES @ 50c | model 52% | edge +0.5c   [LEAN]
-          on Kalshi: "Penn St. wins by over 7.5 points" -> tap YES
+SMU @ Stanford   (Sat 11/28 2:30 PM)
+  Model: SMU -7.2, total 58.5   |   Stanford wins 32%, SMU wins 68%
+  WINNER: SMU to WIN the game
+          BUY NO @ 66c | model 68% | edge +0.0c   [LEAN]
+          on Kalshi: "Stanford wins" -> tap NO
+  SPREAD: SMU wins by MORE than 1.5
+          BUY YES @ 75c | model 65% | edge -11.2c   [PASS]
+          on Kalshi: "SMU wins by over 1.5 points" -> tap YES
+  TOTAL : UNDER 60.5 total points
+          BUY NO @ 26c | model 54% | edge +27.0c   [BET]
+          on Kalshi: "Full Game: Over 60.5 points scored" -> tap NO
+
+Jacksonville State @ Delaware   (Sat 11/28 2:30 PM)
+  Model: Delaware -1.2, total 56.9   |   Delaware wins 53%, Jacksonville State wins 47%
+  WINNER: Delaware to WIN the game
+          BUY NO @ 24c | model 53% | edge +28.1c   [BET]
+          on Kalshi: "Jacksonville St. wins" -> tap NO
+  SPREAD: Jacksonville State wins by 2 or fewer, or loses
+          BUY NO @ 30c | model 59% | edge +27.4c   [BET]
+          on Kalshi: "Jacksonville St. wins by over 2.5 points" -> tap NO
   TOTAL : OVER 52.5 total points
-          BUY YES @ 39c | model 51% | edge +10.2c   [BET]
+          BUY YES @ 36c | model 61% | edge +23.2c   [BET]
+          on Kalshi: "Full Game: Over 52.5 points scored" -> tap YES
+
+Tulane @ South Florida   (Sat 11/28 2:30 PM)
+  Model: South Florida -8.5, total 40.9   |   South Florida wins 71%, Tulane wins 29%
+  WINNER: South Florida to WIN the game
+          BUY YES @ 70c | model 71% | edge -0.8c   [PASS]
+          on Kalshi: "South Florida wins" -> tap YES
+  SPREAD: South Florida wins by MORE than 7.5
+          BUY YES @ 39c | model 52% | edge +11.5c   [BET]
+          on Kalshi: "South Florida wins by over 7.5 points" -> tap YES
+  TOTAL : UNDER 43.5 total points
+          BUY NO @ 39c | model 56% | edge +15.3c   [BET]
+          on Kalshi: "Full Game: Over 43.5 points scored" -> tap NO
+
+Cincinnati @ BYU   (Sat 11/28 2:30 PM)
+  Model: BYU -15.9, total 53.3   |   BYU wins 85%, Cincinnati wins 15%
+  WINNER: BYU to WIN the game
+          BUY NO @ 97c | model 85% | edge -12.3c   [PASS]   (thin market or extreme price)
+          on Kalshi: "Cincinnati wins" -> tap NO
+  SPREAD: BYU wins by 16 or fewer, or loses
+          BUY NO @ 34c | model 51% | edge +15.9c   [BET]
+          on Kalshi: "BYU wins by over 16.5 points" -> tap NO
+  TOTAL : OVER 52.5 total points
+          BUY YES @ 43c | model 52% | edge +7.4c   [BET]
           on Kalshi: "Full Game: Over 52.5 points scored" -> tap YES
 
 UTEP @ Northern Illinois   (Sat 11/28 2:30 PM)
-  Model: Northern Illinois -3.6, total 51.9   |   Northern Illinois wins 60%, UTEP wins 40%
+  Model: Northern Illinois -3.6, total 51.7   |   Northern Illinois wins 59%, UTEP wins 41%
   WINNER: Northern Illinois to WIN the game
-          BUY NO @ 64c | model 60% | edge -5.9c   [PASS]
+          BUY NO @ 87c | model 59% | edge -28.4c   [PASS]
           on Kalshi: "UTEP wins" -> tap NO
   SPREAD: Northern Illinois wins by 5 or fewer, or loses
-          BUY NO @ 53c | model 54% | edge -0.3c   [PASS]
+          BUY NO @ 26c | model 55% | edge +27.3c   [BET]
           on Kalshi: "Northern Illinois wins by over 5.5 points" -> tap NO
-  TOTAL : OVER 51.5 total points
-          BUY YES @ 47c | model 52% | edge +3.0c   [LEAN]
-          on Kalshi: "Full Game: Over 51.5 points scored" -> tap YES
+  TOTAL : UNDER 53.5 total points
+          BUY NO @ 46c | model 54% | edge +5.8c   [BET]
+          on Kalshi: "Full Game: Over 53.5 points scored" -> tap NO
 
-Jacksonville State @ Delaware   (Sat 11/28 2:30 PM)
-  Model: Delaware -1.6, total 57.1   |   Delaware wins 55%, Jacksonville State wins 45%
-  WINNER: Delaware to WIN the game
-          BUY NO @ 57c | model 55% | edge -4.0c   [PASS]
-          on Kalshi: "Jacksonville St. wins" -> tap NO
-  SPREAD: Delaware wins by 2 or fewer, or loses
-          BUY NO @ 49c | model 51% | edge +0.0c   [LEAN]
-          on Kalshi: "Delaware wins by over 2.5 points" -> tap NO
-  TOTAL : UNDER 57.5 total points
-          BUY NO @ 48c | model 51% | edge +1.1c   [LEAN]
-          on Kalshi: "Full Game: Over 57.5 points scored" -> tap NO
+Georgia Tech @ Georgia   (Sat 11/28 2:30 PM)
+  Model: Georgia -33.1, total 56.5   |   Georgia wins 98%, Georgia Tech wins 2%
+  WINNER: Georgia Tech to WIN the game
+          BUY YES @ 1c | model 2% | edge +0.5c   [LEAN]   (thin market or extreme price)
+          on Kalshi: "Georgia Tech wins" -> tap YES
+  SPREAD: Georgia wins by 36 or fewer, or loses
+          BUY NO @ 27c | model 61% | edge +32.5c   [BET]
+          on Kalshi: "Georgia wins by over 36.5 points" -> tap NO
+  TOTAL : OVER 56.5 total points
+          BUY YES @ 48c | model 51% | edge +1.7c   [LEAN]
+          on Kalshi: "Full Game: Over 56.5 points scored" -> tap YES
+
+Duke @ Wake Forest   (Sat 11/28 2:30 PM)
+  Model: Wake Forest -10.9, total 53.9   |   Wake Forest wins 76%, Duke wins 24%
+  WINNER: Wake Forest to WIN the game
+          BUY YES @ 75c | model 76% | edge -0.3c   [PASS]
+          on Kalshi: "Wake Forest wins" -> tap YES
+  SPREAD: Wake Forest wins by MORE than 10.5
+          BUY YES @ 36c | model 51% | edge +13.4c   [BET]
+          on Kalshi: "Wake Forest wins by over 10.5 points" -> tap YES
+  TOTAL : OVER 50.5 total points
+          BUY YES @ 30c | model 58% | edge +27.0c   [BET]
+          on Kalshi: "Full Game: Over 50.5 points scored" -> tap YES
+
+Massachusetts @ Bowling Green   (Sat 11/28 2:30 PM)
+  Model: Bowling Green -2.8, total 39.8   |   Bowling Green wins 58%, Massachusetts wins 42%
+  WINNER: Bowling Green to WIN the game
+          BUY NO @ 61c | model 58% | edge -5.1c   [PASS]
+          on Kalshi: "UMass wins" -> tap NO
+  SPREAD: Bowling Green wins by 4 or fewer, or loses
+          BUY NO @ 53c | model 54% | edge -0.8c   [PASS]
+          on Kalshi: "Bowling Green wins by over 4.5 points" -> tap NO
+  TOTAL : OVER 38.5 total points
+          BUY YES @ 38c | model 54% | edge +14.6c   [BET]
+          on Kalshi: "Full Game: Over 38.5 points scored" -> tap YES
+
+Penn State @ Maryland   (Sat 11/28 2:30 PM)
+  Model: Penn State -8.0, total 53.3   |   Maryland wins 30%, Penn State wins 70%
+  WINNER: Penn State to WIN the game
+          BUY YES @ 47c | model 70% | edge +21.1c   [BET]
+          on Kalshi: "Penn St. wins" -> tap YES
+  SPREAD: Penn State wins by MORE than 5.5
+          BUY YES @ 26c | model 56% | edge +28.5c   [BET]
+          on Kalshi: "Penn St. wins by over 5.5 points" -> tap YES
+  TOTAL : OVER 51.5 total points
+          BUY YES @ 37c | model 55% | edge +15.9c   [BET]
+          on Kalshi: "Full Game: Over 51.5 points scored" -> tap YES
 
 UAB @ North Texas   (Sat 11/28 3:00 PM)
-  Model: North Texas -15.7, total 63.7   |   North Texas wins 84%, UAB wins 16%
+  Model: North Texas -16.1, total 64.2   |   North Texas wins 85%, UAB wins 15%
   WINNER: North Texas to WIN the game
-          BUY YES @ 57c | model 84% | edge +25.6c   [BET]
+          BUY YES @ 61c | model 85% | edge +22.7c   [BET]
           on Kalshi: "North Texas wins" -> tap YES
-  SPREAD: North Texas wins by MORE than 7.5
-          BUY YES @ 31c | model 70% | edge +37.5c   [BET]
-          on Kalshi: "North Texas wins by over 7.5 points" -> tap YES
-  TOTAL : OVER 51.5 total points
-          BUY YES @ 33c | model 77% | edge +42.5c   [BET]
-          on Kalshi: "Full Game: Over 51.5 points scored" -> tap YES
+  SPREAD: North Texas wins by MORE than 10.5
+          BUY YES @ 28c | model 64% | edge +34.9c   [BET]
+          on Kalshi: "North Texas wins by over 10.5 points" -> tap YES
+  TOTAL : OVER 43.5 total points
+          BUY YES @ 31c | model 90% | edge +57.3c   [BET]
+          on Kalshi: "Full Game: Over 43.5 points scored" -> tap YES
 
 Oklahoma @ Missouri   (Sat 11/28 3:15 PM)
-  Model: Missouri -3.2, total 39.7   |   Missouri wins 58%, Oklahoma wins 42%
+  Model: Missouri -3.3, total 39.7   |   Missouri wins 59%, Oklahoma wins 41%
   WINNER: Missouri to WIN the game
-          BUY NO @ 53c | model 58% | edge +3.5c   [LEAN]
+          BUY NO @ 52c | model 59% | edge +4.8c   [LEAN]
           on Kalshi: "Oklahoma wins" -> tap NO
-  SPREAD: Oklahoma wins by 2 or fewer, or loses
-          BUY NO @ 57c | model 64% | edge +4.9c   [LEAN]
-          on Kalshi: "Oklahoma wins by over 2.5 points" -> tap NO
+  SPREAD: Missouri wins by MORE than 3.5
+          BUY YES @ 43c | model 50% | edge +5.3c   [BET]
+          on Kalshi: "Missouri wins by over 3.5 points" -> tap YES
   TOTAL : UNDER 40.5 total points
-          BUY NO @ 45c | model 51% | edge +4.4c   [LEAN]
+          BUY NO @ 49c | model 52% | edge +0.9c   [LEAN]
           on Kalshi: "Full Game: Over 40.5 points scored" -> tap NO
 
 Michigan State @ Rutgers   (Sat 11/28 3:15 PM)
-  Model: Michigan State -2.8, total 53.2   |   Rutgers wins 43%, Michigan State wins 57%
+  Model: Michigan State -2.9, total 53.1   |   Rutgers wins 43%, Michigan State wins 57%
   WINNER: Michigan State to WIN the game
-          BUY NO @ 56c | model 57% | edge -0.9c   [PASS]
-          on Kalshi: "Rutgers wins" -> tap NO
-  SPREAD: Rutgers wins by 2 or fewer, or loses
-          BUY NO @ 61c | model 62% | edge -0.6c   [PASS]
-          on Kalshi: "Rutgers wins by over 2.5 points" -> tap NO
-  TOTAL : OVER 51.5 total points
-          BUY YES @ 36c | model 54% | edge +16.4c   [BET]
-          on Kalshi: "Full Game: Over 51.5 points scored" -> tap YES
+          BUY YES @ 45c | model 57% | edge +10.6c   [BET]
+          on Kalshi: "Michigan St. wins" -> tap YES
+  SPREAD: Michigan State wins by MORE than 2.5
+          BUY YES @ 38c | model 52% | edge +12.1c   [BET]
+          on Kalshi: "Michigan St. wins by over 2.5 points" -> tap YES
+  TOTAL : OVER 52.5 total points
+          BUY YES @ 40c | model 52% | edge +10.4c   [BET]
+          on Kalshi: "Full Game: Over 52.5 points scored" -> tap YES
 
 Boise State @ Colorado State   (Sat 11/28 5:00 PM)
-  Model: Boise State -19.6, total 85.2   |   Colorado State wins 10%, Boise State wins 90%
+  Model: Boise State -19.5, total 84.6   |   Colorado State wins 10%, Boise State wins 90%
   WINNER: Boise State to WIN the game
-          BUY NO @ 93c | model 89% | edge -4.0c   [PASS]   (thin market or extreme price)
+          BUY NO @ 93c | model 90% | edge -3.9c   [PASS]   (thin market or extreme price)
           on Kalshi: "Colorado St. wins" -> tap NO
   SPREAD: Boise State wins by 27 or fewer, or loses
-          BUY NO @ 63c | model 70% | edge +5.0c   [BET]
+          BUY NO @ 62c | model 70% | edge +6.7c   [BET]
           on Kalshi: "Boise St. wins by over 27.5 points" -> tap NO
-  TOTAL : OVER 77.5 total points
-          BUY YES @ 48c | model 68% | edge +18.4c   [BET]
-          on Kalshi: "Full Game: Over 77.5 points scored" -> tap YES
+  TOTAL : OVER 76.5 total points
+          BUY YES @ 53c | model 69% | edge +14.2c   [BET]
+          on Kalshi: "Full Game: Over 76.5 points scored" -> tap YES
 
 Kansas @ Oklahoma State   (Sat 11/28 5:15 PM)
-  Model: Oklahoma State -6.6, total 68.8   |   Oklahoma State wins 67%, Kansas wins 33%
+  Model: Oklahoma State -6.4, total 68.4   |   Oklahoma State wins 66%, Kansas wins 34%
   WINNER: Oklahoma State to WIN the game
-          BUY YES @ 67c | model 67% | edge -1.6c   [PASS]
+          BUY YES @ 67c | model 66% | edge -2.5c   [PASS]
           on Kalshi: "Oklahoma St. wins" -> tap YES
-  SPREAD: Oklahoma State wins by MORE than 3.5
-          BUY YES @ 55c | model 59% | edge +2.0c   [LEAN]
-          on Kalshi: "Oklahoma St. wins by over 3.5 points" -> tap YES
-  TOTAL : OVER 67.5 total points
-          BUY YES @ 44c | model 53% | edge +7.2c   [BET]
-          on Kalshi: "Full Game: Over 67.5 points scored" -> tap YES
+  SPREAD: Oklahoma State wins by MORE than 4.5
+          BUY YES @ 53c | model 55% | edge +0.6c   [LEAN]
+          on Kalshi: "Oklahoma St. wins by over 4.5 points" -> tap YES
+  TOTAL : OVER 66.5 total points
+          BUY YES @ 47c | model 55% | edge +6.3c   [BET]
+          on Kalshi: "Full Game: Over 66.5 points scored" -> tap YES
 
 San Diego State @ Washington State   (Sat 11/28 5:30 PM)
-  Model: San Diego State -0.1, total 44.6   |   Washington State wins 50%, San Diego State wins 50%
+  Model: Washington State -0.2, total 44.7   |   Washington State wins 50%, San Diego State wins 50%
   WINNER: Washington State to WIN the game
-          BUY YES @ 58c | model 50% | edge -9.7c   [PASS]
+          BUY YES @ 61c | model 50% | edge -12.3c   [PASS]
           on Kalshi: "Washington St. wins" -> tap YES
   SPREAD: Washington State wins by 2 or fewer, or loses
-          BUY NO @ 46c | model 56% | edge +7.8c   [BET]
+          BUY NO @ 45c | model 55% | edge +8.6c   [BET]
           on Kalshi: "Washington St. wins by over 2.5 points" -> tap NO
   TOTAL : UNDER 45.5 total points
-          BUY NO @ 46c | model 53% | edge +5.0c   [LEAN]
+          BUY NO @ 46c | model 52% | edge +3.9c   [LEAN]
           on Kalshi: "Full Game: Over 45.5 points scored" -> tap NO
 
 Tennessee @ Vanderbilt   (Sat 11/28 6:00 PM)
-  Model: Tennessee -15.2, total 47.8   |   Vanderbilt wins 16%, Tennessee wins 84%
+  Model: Tennessee -14.9, total 47.9   |   Vanderbilt wins 16%, Tennessee wins 84%
   WINNER: Tennessee to WIN the game
-          BUY YES @ 83c | model 84% | edge -0.5c   [PASS]
-          on Kalshi: "Tennessee wins" -> tap YES
+          BUY NO @ 84c | model 84% | edge -1.3c   [PASS]
+          on Kalshi: "Vanderbilt wins" -> tap NO
   SPREAD: Tennessee wins by MORE than 14.5
-          BUY YES @ 45c | model 51% | edge +4.7c   [LEAN]
+          BUY YES @ 44c | model 51% | edge +4.9c   [LEAN]
           on Kalshi: "Tennessee wins by over 14.5 points" -> tap YES
   TOTAL : OVER 47.5 total points
-          BUY YES @ 37c | model 52% | edge +12.9c   [BET]
+          BUY YES @ 36c | model 52% | edge +13.9c   [BET]
           on Kalshi: "Full Game: Over 47.5 points scored" -> tap YES
 
 Purdue @ Indiana   (Sat 11/28 6:00 PM)
-  Model: Indiana -22.7, total 51.0   |   Indiana wins 93%, Purdue wins 7%
+  Model: Indiana -22.9, total 51.0   |   Indiana wins 94%, Purdue wins 6%
   WINNER: Indiana to WIN the game
-          BUY NO @ 95c | model 93% | edge -2.3c   [PASS]   (thin market or extreme price)
+          BUY NO @ 95c | model 94% | edge -1.7c   [PASS]   (thin market or extreme price)
           on Kalshi: "Purdue wins" -> tap NO
   SPREAD: Indiana wins by 27 or fewer, or loses
-          BUY NO @ 59c | model 63% | edge +2.3c   [LEAN]
+          BUY NO @ 59c | model 62% | edge +1.1c   [LEAN]
           on Kalshi: "Indiana wins by over 27.5 points" -> tap NO
   TOTAL : UNDER 51.5 total points
-          BUY NO @ 47c | model 50% | edge +1.7c   [LEAN]
+          BUY NO @ 46c | model 51% | edge +3.5c   [LEAN]
           on Kalshi: "Full Game: Over 51.5 points scored" -> tap NO
 
-Auburn @ Alabama   (Sat 11/28 6:30 PM)
-  Model: Alabama -16.4, total 52.6   |   Alabama wins 86%, Auburn wins 14%
-  WINNER: Alabama to WIN the game
-          BUY NO @ 85c | model 86% | edge -0.2c   [PASS]
-          on Kalshi: "Auburn wins" -> tap NO
-  SPREAD: Alabama wins by MORE than 10.5
-          BUY YES @ 60c | model 65% | edge +3.0c   [LEAN]
-          on Kalshi: "Alabama wins by over 10.5 points" -> tap YES
-  TOTAL : OVER 52.5 total points
-          BUY YES @ 45c | model 50% | edge +3.6c   [LEAN]
-          on Kalshi: "Full Game: Over 52.5 points scored" -> tap YES
-
 Washington @ Oregon   (Sat 11/28 6:30 PM)
-  Model: Oregon -13.8, total 53.6   |   Oregon wins 82%, Washington wins 18%
+  Model: Oregon -13.7, total 53.3   |   Oregon wins 81%, Washington wins 19%
   WINNER: Oregon to WIN the game
-          BUY NO @ 84c | model 82% | edge -3.4c   [PASS]
+          BUY NO @ 83c | model 81% | edge -2.8c   [PASS]
           on Kalshi: "Washington wins" -> tap NO
   SPREAD: Oregon wins by MORE than 7.5
-          BUY YES @ 64c | model 66% | edge -0.0c   [PASS]
+          BUY YES @ 63c | model 65% | edge +0.2c   [LEAN]
           on Kalshi: "Oregon wins by over 7.5 points" -> tap YES
   TOTAL : OVER 53.5 total points
-          BUY YES @ 43c | model 50% | edge +5.4c   [BET]
+          BUY YES @ 44c | model 50% | edge +4.5c   [LEAN]
           on Kalshi: "Full Game: Over 53.5 points scored" -> tap YES
 
+Auburn @ Alabama   (Sat 11/28 6:30 PM)
+  Model: Alabama -16.1, total 52.9   |   Alabama wins 85%, Auburn wins 15%
+  WINNER: Alabama to WIN the game
+          BUY NO @ 84c | model 85% | edge +0.0c   [LEAN]
+          on Kalshi: "Auburn wins" -> tap NO
+  SPREAD: Alabama wins by MORE than 14.5
+          BUY YES @ 48c | model 54% | edge +4.4c   [LEAN]
+          on Kalshi: "Alabama wins by over 14.5 points" -> tap YES
+  TOTAL : OVER 52.5 total points
+          BUY YES @ 50c | model 51% | edge -0.4c   [PASS]
+          on Kalshi: "Full Game: Over 52.5 points scored" -> tap YES
+
 Pittsburgh @ California   (Sat 11/28 6:30 PM)
-  Model: Pittsburgh -11.0, total 50.6   |   California wins 24%, Pittsburgh wins 76%
+  Model: Pittsburgh -11.9, total 51.3   |   California wins 22%, Pittsburgh wins 78%
   WINNER: Pittsburgh to WIN the game
-          BUY NO @ 77c | model 76% | edge -1.9c   [PASS]
+          BUY NO @ 76c | model 78% | edge +1.0c   [LEAN]
           on Kalshi: "California wins" -> tap NO
-  SPREAD: Pittsburgh wins by MORE than 10.5
-          BUY YES @ 47c | model 51% | edge +2.2c   [LEAN]
-          on Kalshi: "Pittsburgh wins by over 10.5 points" -> tap YES
-  TOTAL : OVER 48.5 total points
-          BUY YES @ 46c | model 55% | edge +7.3c   [BET]
-          on Kalshi: "Full Game: Over 48.5 points scored" -> tap YES
+  SPREAD: Pittsburgh wins by MORE than 7.5
+          BUY YES @ 54c | model 61% | edge +5.2c   [BET]
+          on Kalshi: "Pittsburgh wins by over 7.5 points" -> tap YES
+  TOTAL : OVER 49.5 total points
+          BUY YES @ 43c | model 55% | edge +9.9c   [BET]
+          on Kalshi: "Full Game: Over 49.5 points scored" -> tap YES
 
 Nevada @ UNLV   (Sat 11/28 8:00 PM)
-  Model: UNLV -8.8, total 41.7   |   UNLV wins 71%, Nevada wins 29%
+  Model: UNLV -9.1, total 41.4   |   UNLV wins 72%, Nevada wins 28%
   WINNER: UNLV to WIN the game
-          BUY YES @ 65c | model 71% | edge +4.6c   [LEAN]
+          BUY YES @ 64c | model 72% | edge +6.7c   [BET]
           on Kalshi: "UNLV wins" -> tap YES
   SPREAD: UNLV wins by MORE than 7.5
-          BUY YES @ 41c | model 52% | edge +9.7c   [BET]
+          BUY YES @ 40c | model 54% | edge +12.4c   [BET]
           on Kalshi: "UNLV wins by over 7.5 points" -> tap YES
   TOTAL : UNDER 43.5 total points
-          BUY NO @ 47c | model 53% | edge +4.7c   [LEAN]
+          BUY NO @ 48c | model 54% | edge +4.3c   [LEAN]
           on Kalshi: "Full Game: Over 43.5 points scored" -> tap NO
 
 Arizona State @ Arizona   (Sat 11/28 8:00 PM)
-  Model: Arizona -14.3, total 56.5   |   Arizona wins 82%, Arizona State wins 18%
+  Model: Arizona -14.0, total 56.2   |   Arizona wins 82%, Arizona State wins 18%
   WINNER: Arizona to WIN the game
-          BUY NO @ 73c | model 82% | edge +7.7c   [BET]
+          BUY NO @ 75c | model 82% | edge +5.3c   [BET]
           on Kalshi: "Arizona St. wins" -> tap NO
   SPREAD: Arizona wins by MORE than 10.5
-          BUY YES @ 44c | model 59% | edge +13.5c   [BET]
+          BUY YES @ 45c | model 58% | edge +11.7c   [BET]
           on Kalshi: "Arizona wins by over 10.5 points" -> tap YES
   TOTAL : OVER 55.5 total points
-          BUY YES @ 43c | model 53% | edge +8.0c   [BET]
+          BUY YES @ 42c | model 52% | edge +8.0c   [BET]
           on Kalshi: "Full Game: Over 55.5 points scored" -> tap YES
 
-Baylor @ Houston   (Sat 11/28 8:30 PM)
-  Model: Houston -4.1, total 51.9   |   Houston wins 61%, Baylor wins 39%
-  WINNER: Houston to WIN the game
-          BUY YES @ 61c | model 61% | edge -1.7c   [PASS]
-          on Kalshi: "Houston wins" -> tap YES
-  SPREAD: Houston wins by MORE than 3.5
-          BUY YES @ 48c | model 53% | edge +3.0c   [LEAN]
-          on Kalshi: "Houston wins by over 3.5 points" -> tap YES
-  TOTAL : UNDER 53.5 total points
-          BUY NO @ 44c | model 54% | edge +7.8c   [BET]
-          on Kalshi: "Full Game: Over 53.5 points scored" -> tap NO
-
 Texas State @ Utah State   (Sat 11/28 8:30 PM)
-  Model: Texas State -8.5, total 52.4   |   Utah State wins 28%, Texas State wins 72%
+  Model: Texas State -8.6, total 52.4   |   Utah State wins 28%, Texas State wins 72%
   WINNER: Texas State to WIN the game
           BUY NO @ 73c | model 72% | edge -2.8c   [PASS]
           on Kalshi: "Utah St. wins" -> tap NO
   SPREAD: Texas State wins by MORE than 7.5
-          BUY YES @ 47c | model 53% | edge +4.3c   [LEAN]
+          BUY YES @ 47c | model 53% | edge +4.0c   [LEAN]
           on Kalshi: "Texas St. wins by over 7.5 points" -> tap YES
   TOTAL : UNDER 53.5 total points
-          BUY NO @ 53c | model 52% | edge -2.4c   [PASS]
+          BUY NO @ 51c | model 52% | edge -0.4c   [PASS]
           on Kalshi: "Full Game: Over 53.5 points scored" -> tap NO
 
+Baylor @ Houston   (Sat 11/28 8:30 PM)
+  Model: Houston -4.6, total 51.8   |   Houston wins 62%, Baylor wins 38%
+  WINNER: Houston to WIN the game
+          BUY YES @ 60c | model 62% | edge +0.0c   [LEAN]
+          on Kalshi: "Houston wins" -> tap YES
+  SPREAD: Houston wins by MORE than 4.5
+          BUY YES @ 44c | model 51% | edge +5.2c   [BET]
+          on Kalshi: "Houston wins by over 4.5 points" -> tap YES
+  TOTAL : UNDER 54.5 total points
+          BUY NO @ 45c | model 56% | edge +9.7c   [BET]
+          on Kalshi: "Full Game: Over 54.5 points scored" -> tap NO
+
 Oregon State @ Fresno State   (Sat 11/28 9:00 PM)
-  Model: Fresno State -2.9, total 59.5   |   Fresno State wins 57%, Oregon State wins 43%
+  Model: Fresno State -3.2, total 58.9   |   Fresno State wins 59%, Oregon State wins 41%
   WINNER: Fresno State to WIN the game
-          BUY YES @ 57c | model 57% | edge -1.3c   [PASS]
-          on Kalshi: "Fresno St. wins" -> tap YES
-  SPREAD: Oregon State wins by 2 or fewer, or loses
-          BUY NO @ 63c | model 62% | edge -2.1c   [PASS]
-          on Kalshi: "Oregon St. wins by over 2.5 points" -> tap NO
-  TOTAL : OVER 57.5 total points
-          BUY YES @ 54c | model 55% | edge -1.0c   [PASS]
-          on Kalshi: "Full Game: Over 57.5 points scored" -> tap YES
+          BUY NO @ 53c | model 59% | edge +3.9c   [LEAN]
+          on Kalshi: "Oregon St. wins" -> tap NO
+  SPREAD: Fresno State wins by MORE than 3.5
+          BUY YES @ 41c | model 50% | edge +7.8c   [BET]
+          on Kalshi: "Fresno St. wins by over 3.5 points" -> tap YES
+  TOTAL : UNDER 68.5 total points
+          BUY NO @ 71c | model 72% | edge -0.5c   [PASS]
+          on Kalshi: "Full Game: Over 68.5 points scored" -> tap NO
 
 Sacramento State @ Hawai'i   (Sat 11/28 10:00 PM)
-  Model: Hawai'i -12.9, total 40.0   |   Hawai'i wins 80%, Sacramento State wins 20%
+  Model: Hawai'i -13.0, total 40.5   |   Hawai'i wins 80%, Sacramento State wins 20%
   WINNER: Hawai'i to WIN the game
-          BUY NO @ 83c | model 80% | edge -3.7c   [PASS]
+          BUY NO @ 83c | model 80% | edge -4.0c   [PASS]
           on Kalshi: "Sacramento St. wins" -> tap NO
-  SPREAD: Hawai'i wins by 16 or fewer, or loses
-          BUY NO @ 59c | model 60% | edge -0.7c   [PASS]
-          on Kalshi: "Hawai'i wins by over 16.5 points" -> tap NO
-  TOTAL : OVER 37.5 total points
-          BUY YES @ 56c | model 57% | edge -0.5c   [PASS]
-          on Kalshi: "Full Game: Over 37.5 points scored" -> tap YES
+  SPREAD: Hawai'i wins by 13 or fewer, or loses
+          BUY NO @ 51c | model 53% | edge -0.2c   [PASS]
+          on Kalshi: "Hawai'i wins by over 13.5 points" -> tap NO
+  TOTAL : OVER 40.5 total points
+          BUY YES @ 48c | model 51% | edge +0.8c   [LEAN]
+          on Kalshi: "Full Game: Over 40.5 points scored" -> tap YES
 
 Saved -> /home/runner/work/AIOCFB/AIOCFB/output/model_picks_all_games.csv
 
@@ -665,98 +485,104 @@ Saved -> /home/runner/work/AIOCFB/AIOCFB/output/model_picks_all_games.csv
  STRONGEST BETS (BET-rated only, best per game)   (1 unit = $1)
 ==============================================================================
 
-#1  BUY NO:  Utah wins by 41 or fewer, or loses
-    Game     : West Virginia @ Utah   (Fri 11/27 8:00 PM)
+#1  BUY NO:  Colorado wins by 25 or fewer, or loses
+    Game     : UCF @ Colorado   (Sat 11/28 1:00 PM)
+    Price    : 10c per contract   ->   buy 10 contract(s) = $1.00   (1 unit)
+    Chance   : model 97% | blended 97% | market 9%   ->  edge +85.9c per contract after fees
+    Why      : Projection: UCF by 2.9; the bet is Colorado winning by more than 25.5.
+    Context  : #58 UCF at #88 Colorado | ATS: Colorado 3-7-1, UCF 7-4
+    On Kalshi: find "Colorado wins by over 25.5 points"  (KXNCAAFSPREAD-26NOV28UCFCOLO-COLO26)  and tap NO
+    !! model and market disagree a lot - check injuries/QB news before betting
+    !! thin volume
+
+#2  BUY NO:  UNDER 67.5 total points
+    Game     : Liberty @ Missouri State   (Sat 11/28 1:00 PM)
     Price    : 9c per contract   ->   buy 11 contract(s) = $0.99   (1 unit)
-    Chance   : model 88% | blended 88% | market 8%   ->  edge +77.9c per contract after fees
-    Why      : Projection: Utah by 23.5; the bet is Utah winning by more than 41.5.
-    Context  : #79 West Virginia at #6 Utah | ATS: Utah 9-2, West Virginia 6-4-1
-    On Kalshi: find "Utah wins by over 41.5 points"  (KXNCAAFSPREAD-26NOV27WVUUTAH-UTAH42)  and tap NO
+    Chance   : model 87% | blended 87% | market 8%   ->  edge +77.6c per contract after fees
+    Why      : Projected total 48.5 vs Kalshi line 67.5.
+    Context  : #38 Liberty at #119 Missouri State | Overs: Missouri State 3-8, Liberty 4-7
+    On Kalshi: find "Full Game: Over 67.5 points scored"  (KXNCAAFTOTAL-26NOV28LIBMOSU-68)  and tap NO
     !! model and market disagree a lot - check injuries/QB news before betting
     !! thin volume
 
-#2  BUY YES:  OVER 51.5 total points
-    Game     : UAB @ North Texas   (Sat 11/28 3:00 PM)
-    Price    : 33c per contract   ->   buy 3 contract(s) = $0.99   (1 unit)
-    Chance   : model 77% | blended 77% | market 32%   ->  edge +42.5c per contract after fees
-    Why      : Projected total 63.7 vs Kalshi line 51.5.
-    Context  : #104 UAB at #43 North Texas | Overs: North Texas 8-3, UAB 1-10
-    On Kalshi: find "Full Game: Over 51.5 points scored"  (KXNCAAFTOTAL-26NOV28UABUNT-52)  and tap YES
-    !! model and market disagree a lot - check injuries/QB news before betting
-    !! thin volume
-
-#3  BUY YES:  North Texas wins by MORE than 7.5
-    Game     : UAB @ North Texas   (Sat 11/28 3:00 PM)
-    Price    : 31c per contract   ->   buy 3 contract(s) = $0.93   (1 unit)
-    Chance   : model 70% | blended 70% | market 30%   ->  edge +37.5c per contract after fees
-    Why      : Projection: North Texas by 15.7; the bet is North Texas winning by more than 7.5.
-    Context  : #104 UAB at #43 North Texas | ATS: North Texas 6-5, UAB 6-4-1
-    On Kalshi: find "North Texas wins by over 7.5 points"  (KXNCAAFSPREAD-26NOV28UABUNT-UNT8)  and tap YES
-    !! model and market disagree a lot - check injuries/QB news before betting
-    !! thin volume
-
-#4  BUY NO:  UNDER 72.5 total points
-    Game     : West Virginia @ Utah   (Fri 11/27 8:00 PM)
+#3  BUY NO:  James Madison wins by 35 or fewer, or loses
+    Game     : Coastal Carolina @ James Madison   (Sat 11/28 1:00 PM)
     Price    : 12c per contract   ->   buy 8 contract(s) = $0.96   (1 unit)
-    Chance   : model 46% | blended 46% | market 10%   ->  edge +33.4c per contract after fees
-    Why      : Projected total 74.1 vs Kalshi line 72.5.
-    Context  : #79 West Virginia at #6 Utah | Overs: Utah 7-4, West Virginia 8-3
-    On Kalshi: find "Full Game: Over 72.5 points scored"  (KXNCAAFTOTAL-26NOV27WVUUTAH-73)  and tap NO
+    Chance   : model 85% | blended 85% | market 12%   ->  edge +72.0c per contract after fees
+    Why      : Projection: James Madison by 19.6; the bet is James Madison winning by more than 35.5.
+    Context  : #108 Coastal Carolina at #31 James Madison | ATS: James Madison 7-4, Coastal Carolina 5-6
+    On Kalshi: find "James Madison wins by over 35.5 points"  (KXNCAAFSPREAD-26NOV28CCARJMU-JMU36)  and tap NO
     !! model and market disagree a lot - check injuries/QB news before betting
     !! thin volume
 
-#5  BUY YES:  UCLA wins by MORE than 7.5
+#4  BUY NO:  USC wins by 13 or fewer, or loses
     Game     : USC @ UCLA   (Sat 11/28 2:30 PM)
-    Price    : 16c per contract   ->   buy 31 contract(s) = $4.96   (5 units)
-    Chance   : model 41% | blended 41% | market 15%   ->  edge +23.7c per contract after fees
-    Why      : Projection: UCLA by 4.0; the bet is UCLA winning by more than 7.5.
+    Price    : 16c per contract   ->   buy 6 contract(s) = $0.96   (1 unit)
+    Chance   : model 87% | blended 87% | market 16%   ->  edge +70.0c per contract after fees
+    Why      : Projection: UCLA by 4.1; the bet is USC winning by more than 13.5.
     Context  : #20 USC at #18 UCLA | ATS: UCLA 9-2, USC 3-8
-    On Kalshi: find "UCLA wins by over 7.5 points"  (KXNCAAFSPREAD-26NOV28USCUCLA-UCLA8)  and tap YES
+    On Kalshi: find "USC wins by over 13.5 points"  (KXNCAAFSPREAD-26NOV28USCUCLA-USC14)  and tap NO
+    !! model and market disagree a lot - check injuries/QB news before betting
     !! thin volume
 
-#6  BUY NO:  USC to LOSE the game (UCLA wins)
-    Game     : USC @ UCLA   (Sat 11/28 2:30 PM)
-    Price    : 37c per contract   ->   buy 13 contract(s) = $4.81   (5 units)
-    Chance   : model 60% | blended 60% | market 36%   ->  edge +21.5c per contract after fees
-    Why      : Projected line: UCLA -4.0 (home win 60.2%).
-    Context  : #20 USC at #18 UCLA | ATS: UCLA 9-2, USC 3-8
-    On Kalshi: find "USC wins"  (KXNCAAFGAME-26NOV28USCUCLA-USC)  and tap NO
+#5  BUY YES:  OVER 49.5 total points
+    Game     : UAB @ North Texas   (Sat 11/28 3:00 PM)
+    Price    : 17c per contract   ->   buy 5 contract(s) = $0.85   (1 unit)
+    Chance   : model 81% | blended 81% | market 16%   ->  edge +63.3c per contract after fees
+    Why      : Projected total 64.2 vs Kalshi line 49.5.
+    Context  : #105 UAB at #43 North Texas | Overs: North Texas 8-3, UAB 1-10
+    On Kalshi: find "Full Game: Over 49.5 points scored"  (KXNCAAFTOTAL-26NOV28UABUNT-50)  and tap YES
+    !! model and market disagree a lot - check injuries/QB news before betting
     !! thin volume
 
-#7  BUY NO:  South Carolina wins by 2 or fewer, or loses
-    Game     : South Carolina @ Clemson   (Sat 11/28 2:00 PM)
-    Price    : 36c per contract   ->   buy 13 contract(s) = $4.68   (5 units)
-    Chance   : model 58% | blended 58% | market 35%   ->  edge +20.5c per contract after fees
-    Why      : Projection: Clemson by 1.3; the bet is South Carolina winning by more than 2.5.
-    Context  : #45 South Carolina at #54 Clemson | ATS: Clemson 5-6, South Carolina 5-6
-    On Kalshi: find "South Carolina wins by over 2.5 points"  (KXNCAAFSPREAD-26NOV28SCARCLEM-SCAR3)  and tap NO
+#6  BUY NO:  Middle Tennessee wins by 13 or fewer, or loses
+    Game     : New Mexico State @ Middle Tennessee   (Sat 11/28 1:00 PM)
+    Price    : 11c per contract   ->   buy 9 contract(s) = $0.99   (1 unit)
+    Chance   : model 69% | blended 69% | market 10%   ->  edge +56.9c per contract after fees
+    Why      : Projection: Middle Tennessee by 6.1; the bet is Middle Tennessee winning by more than 13.5.
+    Context  : #126 New Mexico State at #116 Middle Tennessee | ATS: Middle Tennessee 7-4, New Mexico State 4-7
+    On Kalshi: find "Middle Tennessee wins by over 13.5 points"  (KXNCAAFSPREAD-26NOV28NMSUMTU-MTU14)  and tap NO
+    !! model and market disagree a lot - check injuries/QB news before betting
     !! thin volume
 
-#8  BUY YES:  Clemson to WIN the game
-    Game     : South Carolina @ Clemson   (Sat 11/28 2:00 PM)
-    Price    : 32c per contract   ->   buy 15 contract(s) = $4.80   (5 units)
-    Chance   : model 53% | blended 53% | market 32%   ->  edge +19.1c per contract after fees
-    Why      : Projected line: Clemson -1.3 (home win 52.6%).
-    Context  : #45 South Carolina at #54 Clemson | ATS: Clemson 5-6, South Carolina 5-6
-    On Kalshi: find "Clemson wins"  (KXNCAAFGAME-26NOV28SCARCLEM-CLEM)  and tap YES
+#7  BUY NO:  Liberty wins by 21 or fewer, or loses
+    Game     : Liberty @ Missouri State   (Sat 11/28 1:00 PM)
+    Price    : 15c per contract   ->   buy 6 contract(s) = $0.90   (1 unit)
+    Chance   : model 69% | blended 69% | market 14%   ->  edge +53.4c per contract after fees
+    Why      : Projection: Liberty by 13.8; the bet is Liberty winning by more than 21.5.
+    Context  : #38 Liberty at #119 Missouri State | ATS: Missouri State 7-4, Liberty 8-3
+    On Kalshi: find "Liberty wins by over 21.5 points"  (KXNCAAFSPREAD-26NOV28LIBMOSU-LIB22)  and tap NO
+    !! model and market disagree a lot - check injuries/QB news before betting
     !! thin volume
 
-#9  BUY YES:  OVER 77.5 total points
-    Game     : Boise State @ Colorado State   (Sat 11/28 5:00 PM)
-    Price    : 48c per contract   ->   buy 10 contract(s) = $4.80   (5 units)
-    Chance   : model 68% | blended 68% | market 48%   ->  edge +18.4c per contract after fees
-    Why      : Projected total 85.2 vs Kalshi line 77.5.
-    Context  : #28 Boise State at #124 Colorado State | Overs: Colorado State 10-1, Boise State 8-3
-    On Kalshi: find "Full Game: Over 77.5 points scored"  (KXNCAAFTOTAL-26NOV28BSUCSU-78)  and tap YES
+#8  BUY NO:  Iowa State wins by 10 or fewer, or loses
+    Game     : Kansas State @ Iowa State   (Sat 11/28 1:00 PM)
+    Price    : 14c per contract   ->   buy 7 contract(s) = $0.98   (1 unit)
+    Chance   : model 61% | blended 61% | market 14%   ->  edge +45.8c per contract after fees
+    Why      : Projection: Iowa State by 6.1; the bet is Iowa State winning by more than 10.5.
+    Context  : #70 Kansas State at #56 Iowa State | ATS: Iowa State 4-6-1, Kansas State 5-5-1
+    On Kalshi: find "Iowa St. wins by over 10.5 points"  (KXNCAAFSPREAD-26NOV28KSUISU-ISU11)  and tap NO
+    !! model and market disagree a lot - check injuries/QB news before betting
     !! thin volume
 
-#10  BUY YES:  Ohio State wins by MORE than 14.5
-    Game     : Michigan @ Ohio State   (Sat 11/28 11:00 AM)
-    Price    : 38c per contract   ->   buy 13 contract(s) = $4.94   (5 units)
-    Chance   : model 57% | blended 57% | market 38%   ->  edge +17.6c per contract after fees
-    Why      : Projection: Ohio State by 17.7; the bet is Ohio State winning by more than 14.5.
-    Context  : #48 Michigan at #7 Ohio State | ATS: Ohio State 5-6, Michigan 4-7
-    On Kalshi: find "Ohio St. wins by over 14.5 points"  (KXNCAAFSPREAD-26NOV28MICHOSU-OSU15)  and tap YES
+#9  BUY YES:  OVER 45.5 total points
+    Game     : Virginia @ Virginia Tech   (Sat 11/28 2:00 PM)
+    Price    : 20c per contract   ->   buy 5 contract(s) = $1.00   (1 unit)
+    Chance   : model 67% | blended 67% | market 20%   ->  edge +45.7c per contract after fees
+    Why      : Projected total 52.6 vs Kalshi line 45.5.
+    Context  : #48 Virginia at #72 Virginia Tech | Overs: Virginia Tech 7-4, Virginia 5-6
+    On Kalshi: find "Full Game: Over 45.5 points scored"  (KXNCAAFTOTAL-26NOV28UVAVT-46)  and tap YES
+    !! model and market disagree a lot - check injuries/QB news before betting
+    !! thin volume
+
+#10  BUY NO:  UNDER 51.5 total points
+    Game     : UCF @ Colorado   (Sat 11/28 1:00 PM)
+    Price    : 15c per contract   ->   buy 6 contract(s) = $0.90   (1 unit)
+    Chance   : model 58% | blended 58% | market 14%   ->  edge +42.2c per contract after fees
+    Why      : Projected total 48.0 vs Kalshi line 51.5.
+    Context  : #58 UCF at #88 Colorado | Overs: Colorado 7-4, UCF 7-4
+    On Kalshi: find "Full Game: Over 51.5 points scored"  (KXNCAAFTOTAL-26NOV28UCFCOLO-52)  and tap NO
+    !! model and market disagree a lot - check injuries/QB news before betting
     !! thin volume
 
 Saved -> /home/runner/work/AIOCFB/AIOCFB/output/recommendations.csv
