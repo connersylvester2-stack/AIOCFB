@@ -6,18 +6,18 @@ Every pick is logged before kickoff and never edited. Flat 1-unit stake at the l
 
 | Status | Picks | W-L | Win % | Units | ROI | Avg price | Avg model prob |
 |---|---|---|---|---|---|---|---|
-| BET | 1059 | 427-632 | 40.3% | -145.1 | -13.7% | 45c | 59% |
-| LEAN | 712 | 396-316 | 55.6% | -29.0 | -4.1% | 56c | 60% |
-| PASS | 686 | 466-220 | 67.9% | -15.8 | -2.3% | 68c | 65% |
-| ALL | 2457 | 1289-1168 | 52.5% | -189.9 | -7.7% | 55c | 61% |
+| BET | 1123 | 463-660 | 41.2% | -128.6 | -11.4% | 45c | 59% |
+| LEAN | 773 | 431-342 | 55.8% | -26.3 | -3.4% | 56c | 60% |
+| PASS | 737 | 496-241 | 67.3% | -24.8 | -3.4% | 68c | 65% |
+| ALL | 2633 | 1390-1243 | 52.8% | -179.7 | -6.8% | 55c | 61% |
 
 ## BET picks by market
 
 | Market | Picks | W-L | Win % | Units | ROI |
 |---|---|---|---|---|---|
-| Winners | 121 | 56-65 | 46.3% | -26.0 | -21.5% |
-| Spreads | 380 | 159-221 | 41.8% | -38.1 | -10.0% |
-| Totals | 558 | 212-346 | 38.0% | -81.0 | -14.5% |
+| Winners | 128 | 60-68 | 46.9% | -24.8 | -19.3% |
+| Spreads | 403 | 172-231 | 42.7% | -30.7 | -7.6% |
+| Totals | 592 | 231-361 | 39.0% | -73.1 | -12.3% |
 
 ## BET picks by week
 
@@ -31,7 +31,7 @@ Every pick is logged before kickoff and never edited. Flat 1-unit stake at the l
 | 10 | 128 | 51-77 | -15.7 | -12.3% |
 | 11 | 115 | 47-68 | -19.0 | -16.5% |
 | 12 | 103 | 24-79 | -51.7 | -50.2% |
-| 13 | 35 | 16-19 | -0.5 | -1.5% |
+| 13 | 99 | 52-47 | +16.0 | +16.2% |
 
 ## Calibration (all graded picks)
 
@@ -39,11 +39,11 @@ If the model is honest, 'Model said' and 'Actually won' should be close.
 
 | Model said | Picks | Avg model prob | Actually won | Avg price paid |
 |---|---|---|---|---|
-| 50-60% | 1448 | 54% | 45% | 47c |
-| 60-70% | 571 | 64% | 55% | 56c |
-| 70-80% | 234 | 74% | 64% | 70c |
-| 80-90% | 149 | 84% | 84% | 82c |
-| 90%+ | 52 | 94% | 88% | 92c |
+| 50-60% | 1560 | 54% | 46% | 47c |
+| 60-70% | 606 | 64% | 55% | 56c |
+| 70-80% | 249 | 74% | 65% | 70c |
+| 80-90% | 161 | 84% | 84% | 82c |
+| 90%+ | 54 | 94% | 89% | 92c |
 
 ## Needs a look: 3 pick(s) where Kalshi's settlement and the final score disagree
 
