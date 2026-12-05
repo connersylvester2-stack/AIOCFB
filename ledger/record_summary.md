@@ -6,18 +6,18 @@ Every pick is logged before kickoff and never edited. Flat 1-unit stake at the l
 
 | Status | Picks | W-L | Win % | Units | ROI | Avg price | Avg model prob |
 |---|---|---|---|---|---|---|---|
-| BET | 1124 | 464-660 | 41.3% | -127.2 | -11.3% | 45c | 59% |
-| LEAN | 776 | 434-342 | 55.9% | -23.6 | -3.0% | 56c | 60% |
-| PASS | 739 | 497-242 | 67.3% | -25.2 | -3.4% | 68c | 65% |
-| ALL | 2639 | 1395-1244 | 52.9% | -175.9 | -6.7% | 55c | 61% |
+| BET | 1130 | 468-662 | 41.4% | -124.6 | -11.0% | 45c | 59% |
+| LEAN | 780 | 436-344 | 55.9% | -24.2 | -3.1% | 56c | 60% |
+| PASS | 745 | 502-243 | 67.4% | -24.0 | -3.2% | 68c | 65% |
+| ALL | 2655 | 1406-1249 | 53.0% | -172.8 | -6.5% | 55c | 61% |
 
 ## BET picks by market
 
 | Market | Picks | W-L | Win % | Units | ROI |
 |---|---|---|---|---|---|
 | Winners | 128 | 60-68 | 46.9% | -24.8 | -19.3% |
-| Spreads | 403 | 172-231 | 42.7% | -30.7 | -7.6% |
-| Totals | 593 | 232-361 | 39.1% | -71.7 | -12.1% |
+| Spreads | 404 | 172-232 | 42.6% | -31.7 | -7.9% |
+| Totals | 598 | 236-362 | 39.5% | -68.1 | -11.4% |
 
 ## BET picks by week
 
@@ -32,7 +32,7 @@ Every pick is logged before kickoff and never edited. Flat 1-unit stake at the l
 | 11 | 115 | 47-68 | -19.0 | -16.5% |
 | 12 | 103 | 24-79 | -51.7 | -50.2% |
 | 13 | 99 | 52-47 | +16.0 | +16.2% |
-| 14 | 1 | 1-0 | +1.4 | +139.9% |
+| 14 | 7 | 5-2 | +3.9 | +56.3% |
 
 ## Calibration (all graded picks)
 
@@ -40,10 +40,10 @@ If the model is honest, 'Model said' and 'Actually won' should be close.
 
 | Model said | Picks | Avg model prob | Actually won | Avg price paid |
 |---|---|---|---|---|
-| 50-60% | 1564 | 54% | 46% | 47c |
-| 60-70% | 607 | 64% | 55% | 56c |
-| 70-80% | 250 | 74% | 64% | 70c |
-| 80-90% | 161 | 84% | 84% | 82c |
+| 50-60% | 1573 | 54% | 46% | 47c |
+| 60-70% | 611 | 64% | 55% | 56c |
+| 70-80% | 252 | 74% | 65% | 70c |
+| 80-90% | 162 | 84% | 84% | 82c |
 | 90%+ | 54 | 94% | 89% | 92c |
 
 ## Needs a look: 3 pick(s) where Kalshi's settlement and the final score disagree
