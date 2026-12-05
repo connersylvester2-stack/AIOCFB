@@ -6,10 +6,10 @@ Every pick is logged before kickoff and never edited. Flat 1-unit stake at the l
 
 | Status | Picks | W-L | Win % | Units | ROI | Avg price | Avg model prob |
 |---|---|---|---|---|---|---|---|
-| BET | 1123 | 463-660 | 41.2% | -128.6 | -11.4% | 45c | 59% |
-| LEAN | 773 | 431-342 | 55.8% | -26.3 | -3.4% | 56c | 60% |
-| PASS | 737 | 496-241 | 67.3% | -24.8 | -3.4% | 68c | 65% |
-| ALL | 2633 | 1390-1243 | 52.8% | -179.7 | -6.8% | 55c | 61% |
+| BET | 1124 | 464-660 | 41.3% | -127.2 | -11.3% | 45c | 59% |
+| LEAN | 776 | 434-342 | 55.9% | -23.6 | -3.0% | 56c | 60% |
+| PASS | 739 | 497-242 | 67.3% | -25.2 | -3.4% | 68c | 65% |
+| ALL | 2639 | 1395-1244 | 52.9% | -175.9 | -6.7% | 55c | 61% |
 
 ## BET picks by market
 
@@ -17,7 +17,7 @@ Every pick is logged before kickoff and never edited. Flat 1-unit stake at the l
 |---|---|---|---|---|---|
 | Winners | 128 | 60-68 | 46.9% | -24.8 | -19.3% |
 | Spreads | 403 | 172-231 | 42.7% | -30.7 | -7.6% |
-| Totals | 592 | 231-361 | 39.0% | -73.1 | -12.3% |
+| Totals | 593 | 232-361 | 39.1% | -71.7 | -12.1% |
 
 ## BET picks by week
 
@@ -32,6 +32,7 @@ Every pick is logged before kickoff and never edited. Flat 1-unit stake at the l
 | 11 | 115 | 47-68 | -19.0 | -16.5% |
 | 12 | 103 | 24-79 | -51.7 | -50.2% |
 | 13 | 99 | 52-47 | +16.0 | +16.2% |
+| 14 | 1 | 1-0 | +1.4 | +139.9% |
 
 ## Calibration (all graded picks)
 
@@ -39,9 +40,9 @@ If the model is honest, 'Model said' and 'Actually won' should be close.
 
 | Model said | Picks | Avg model prob | Actually won | Avg price paid |
 |---|---|---|---|---|
-| 50-60% | 1560 | 54% | 46% | 47c |
-| 60-70% | 606 | 64% | 55% | 56c |
-| 70-80% | 249 | 74% | 65% | 70c |
+| 50-60% | 1564 | 54% | 46% | 47c |
+| 60-70% | 607 | 64% | 55% | 56c |
+| 70-80% | 250 | 74% | 64% | 70c |
 | 80-90% | 161 | 84% | 84% | 82c |
 | 90%+ | 54 | 94% | 89% | 92c |
 
